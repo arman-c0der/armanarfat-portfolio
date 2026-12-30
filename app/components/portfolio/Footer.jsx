@@ -17,7 +17,7 @@ const nav = [
 const socials = [
   { label: 'GitHub', href: 'https://github.com/arman-c0der', icon: FaGithub },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/arman-c0der/', icon: FaLinkedin },
-  { label: 'Instagram', href: 'https://www.instagram.com/arman.arfat24/', icon: FaInstagram },
+  // { label: 'Instagram', href: 'https://www.instagram.com/arman.arfat24/', icon: FaInstagram },
   { label: 'Email Arman', href: 'mailto:arman.arfat24@gmail.com', icon: Mail },
 ];
 
